@@ -1,5 +1,5 @@
 // tests/calculator.test.js
-const { add, subtract } = require('../src/calculator');
+const { add, subtract, multiply } = require('../src/calculator');
 
 describe('Calculator', () => {
   test('addition de deux nombres positifs', () => {
@@ -10,7 +10,7 @@ describe('Calculator', () => {
     expect(subtract(10, 4)).toBe(6);
   });
 
-  test('multiplication non implémentée doit échouer', () => {
+  test('multiplication fonctionnelle', () => {
     expect(multiply(2, 3)).toBe(6);
   });
 });
