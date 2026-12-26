@@ -1,0 +1,17 @@
+{
+  "name": "ci-testing-lab",
+  "version": "1.0.0",
+  "description": "Calculatrice Node.js pour le lab tests automatisés en CI",
+  "main": "src/calculator.js",
+  "scripts": {
+    "test": "jest --verbose",
+    "test:coverage": "jest --coverage"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "jest": "^30.5.2",
+    "jest-junit": "^17.0.0"
+  }
+}
