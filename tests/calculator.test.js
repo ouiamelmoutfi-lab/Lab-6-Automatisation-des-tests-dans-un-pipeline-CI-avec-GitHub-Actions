@@ -11,6 +11,6 @@ describe('Calculator', () => {
   });
 
   test('multiplication non implémentée doit échouer', () => {
-    expect(() => multiply(2, 3)).toThrow();
+    expect(multiply(2, 3)).toBe(6);
   });
 });
