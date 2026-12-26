@@ -40,3 +40,21 @@ npm run test:coverage
 > **Remarques :**
 > - Le workflow utilise `actions/checkout@v4`, `actions/setup-node@v4` et `actions/upload-artifact@v4` (les versions `@v3` étant retirées par GitHub Actions).
 > - Pour déclencher réellement l'échec du test `multiply` avant son implémentation, le test appelle `expect(multiply(2, 3)).toBe(6)` (un `expect(() => multiply(2, 3)).toThrow()` aurait attrapé la `ReferenceError` et réussi).
+
+## Captures GitHub réelles
+
+**Figure 06 — Page principale du dépôt GitHub.** Dépôt `Lab-6-Automatisation-des-tests-dans-un-pipeline-CI-avec-GitHub-Actions` avec `.github/workflows/ci.yml`, `src/`, `tests/` et `jest.config.js`.
+
+![Dépôt GitHub Lab 6](captures/06-github-repo.png)
+
+**Figure 07 — Onglet GitHub Actions.** Historique des exécutions montrant l'échec volontaire (`#2`) et le retour au vert (`#3`).
+
+![Onglet Actions Lab 6](captures/07-github-actions.png)
+
+**Figure 08 — Run en échec volontaire (`51987125665`).** Test manquant `multiply` détecté par le pipeline CI.
+
+![Run échec Lab 6](captures/08-github-run-fail.png)
+
+**Figure 09 — Run réussi (`51987203991`) et artefacts.** Job `build` au vert avec les deux artefacts `coverage-report` et `test-report`.
+
+![Run succès et artefacts Lab 6](captures/09-github-run-success.png)
